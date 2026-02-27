@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz do TG </title>
+    <link rel="stylesheet" href="tg.css">
+</head>
+<body>
+    <Script>
+    function funcao(num){
+        if (num==1){
+            alert("Respota certa")
+
+        }else{
+
+            alert("Respota errada")
+        }
+
+        window.location.href="pergunta4.html"
+
+    }
+</Script>
+
+    <header class="main-header">
+        <div class="logo"> <a href="index.html" class="next-link">QUIZ DO TG</a></div>
+        <div class="user-info">Boa sorte</div>
+    </header>
+
+    <main class="container">
+        <div class="quiz-card">
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 20%;"></div>
+            </div>
+
+            <section class="question-section">
+                <span class="q-number">Questão 03 de 07</span>
+                <h1> Qual é o livro mais vendido no mundo a seguir à Bíblia? </h1>
+
+                <div class="options">
+                    <button onclick="funcao(1)" class="opt-btn correct">Dom Quixote</button>
+                    <button onclick="funcao(2)" class="opt-btn wrong">Harry Potter e a Pedra Filosofal</button>
+                    <button onclick="funcao(3)" class="opt-btn wrong">Um Conto de Duas Cidades</button>
+                    <button onclick="funcao(4)" class="opt-btn wrong">O Senhor dos Anéis</button>
+                </div>
+            </section>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Quiz do TG - Todos os direitos reservados</p>
+        <div class="social-icons">🌐 tg.quiz.com</div>
+    </footer>
+
+</body>
+</html>
